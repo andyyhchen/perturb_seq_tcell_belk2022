@@ -1,6 +1,6 @@
 # Julia Perturbation Sequencing
 
-This repository contains code and data for perturbation sequencing analysis of T cells.
+This repository contains code and data for perturb-seq of T cells.
 
 ## Project Structure
 
