@@ -1,0 +1,27 @@
+name: pertpy-env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scanpy
+  - anndata
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - statsmodels
+  - pytables
+  - tqdm
+  - numba
+  - pytorch
+  - pip:
+      - pertpy[de]        # full pertpy installation (includes DE tools)
+      - pydeseq2          # DE method used by pertpy
+      - mudata            # multimodal data container
+      - upsetplot
+      - python-igraph
+      - leidenalg
